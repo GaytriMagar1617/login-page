@@ -1,0 +1,88 @@
+body{
+    margin:0 px;
+    font-family:Arial;
+    background:white;
+
+
+}
+
+.login-container{
+    width:300px;
+    margin:100px auto;
+    text-align:center;
+}
+
+h1{
+    color:rgb(44, 44, 84);
+    margin-bottom:5px;
+}
+
+.subtitle {
+  color: gray;
+  margin-bottom: 30px;
+}
+
+form{
+    text-align:left;
+
+}
+
+label{
+    font-size:14px;
+    color:rgb(51, 51, 51);
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0 20px;
+  border: 1px solid rgb(204, 204, 204);
+  border-radius: 5px;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.remember {
+  font-size: 14px;
+}
+
+.forgot {
+  color: red;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: rgb(31, 111, 109);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: rgba(17, 85, 204, 0.8);
+}
+
+hr {
+  margin: 25px 0;
+}
+
+.signup {
+  font-size: 14px;
+}
+
+.signup a {
+  color: rgb(31, 111, 109);
+  font-weight: bold;
+  text-decoration: none;
+}
