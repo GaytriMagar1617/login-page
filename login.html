@@ -22,8 +22,8 @@
                 <label>Username</label>
                 <input type="text" placeholder="Enter your username" required> 
                 <label>Password</label>
-                <input type="password" placeholder="Enter your password" required>
-                <!-- <input type="submit" value="Login"> -->
+                <input type="password" placeholder="Enter your password" id="password" required> 
+                <span class="toggle" onclick="togglePassword()">👁️</span>
 
             <div class="options">
 
@@ -34,17 +34,22 @@
             </div>
 
             <button type="submit">Login</button>
+            <p id="message"></p>
+
+
             
             
             </form>
-            
+
             <hr>
             <p class="signup">Don't have an account? 
                 <a href="#">Sign up</a>
             </p>
             </div>
 
-            
+           <script src="script.js">
+
+           </script> 
         
     </body>
 </html>

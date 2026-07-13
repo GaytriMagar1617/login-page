@@ -86,3 +86,10 @@ hr {
   font-weight: bold;
   text-decoration: none;
 }
+
+.toggle {
+  position: relative;
+  left: 96%;
+  top: -50px;
+  cursor: pointer;
+}
