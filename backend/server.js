@@ -1,9 +1,12 @@
 const express = require("express");
+const mysql = require("mysql2");
+const cors = require("cors");
 const db = require("./db");
 
-const app = express();
+const app = express();   // ✅ FIRST create app
 
 // Middleware
+app.use(cors());         // ✅ THEN use it
 app.use(express.json());
 
 // Test route
@@ -11,7 +14,7 @@ app.get("/", (req, res) => {
     res.send("🚀 Server is running successfully!");
 });
 
-// ✅ LOGIN ROUTE (PASTE HERE)
+// LOGIN ROUTE
 app.post("/login", (req, res) => {
     const { username, password } = req.body;
 
